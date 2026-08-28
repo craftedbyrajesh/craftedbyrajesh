@@ -56,7 +56,7 @@ OPEN_TO  =  Entry-Level Java Developer Roles
 | :-- | :-- |
 | Backend | Spring Boot, Spring Security, Spring Data JPA, JDBC, Hibernate, REST APIs |
 | Microservices | Eureka Service Discovery, Feign Clients, API Gateway |
-| Database | MySQL, PostgreSQL â schema design, foreign key constraints |
+| Database | MySQL, PostgreSQL — schema design, foreign key constraints |
 | Frontend | React (functional components, hooks) |
 | DevOps | Docker, Kubernetes, GitHub Actions CI/CD |
 | Concepts | SDLC, Agile, Scrum, Cloud Computing fundamentals |
