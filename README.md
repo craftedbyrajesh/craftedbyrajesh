@@ -118,12 +118,12 @@ education:
   - degree: Master of Computer Applications
     school: ATME College of Engineering, Mysuru
     gpa: 8.31 / 10.0
-    duration: 02/2024 â 12/2025
+    duration: 02/2024 -12/2025
 
   - degree: Bachelor of Computer Applications
     school: Seshadripuram Degree College, Mysuru
     gpa: 8.36 / 10.0
-    duration: 10/2020 â 09/2023
+    duration: 10/2020 - 09/2023
 
 certifications:
   - Web Development Fundamentals â LetsPro Academy
