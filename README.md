@@ -105,7 +105,7 @@ End-to-end pipeline: topic â classification â script â assembled 
 ## `> cat experience.log`
 
 **Full Stack Web Development Intern** â TechnoTut Solutions LLP
-`11/2024 â 01/2025`
+`11/2024 - 01/2025`
 - Performed backend database operations using MySQL and JDBC
 - Assisted in integrating frontend and backend components using Java, HTML, CSS, JavaScript
 
@@ -118,7 +118,7 @@ education:
   - degree: Master of Computer Applications
     school: ATME College of Engineering, Mysuru
     gpa: 8.31 / 10.0
-    duration: 02/2024 -12/2025
+    duration: 02/2024 - 12/2025
 
   - degree: Bachelor of Computer Applications
     school: Seshadripuram Degree College, Mysuru
