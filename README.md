@@ -154,10 +154,6 @@ open_to:
 
 </div>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=craftedbyrajesh&bg_color=0A0F08&color=CAFF3C&line=8AFF57&point=E8F5E1&area=true&hide_border=true" width="100%" />
-</div>
-
 ---
 
 <div align="center">
