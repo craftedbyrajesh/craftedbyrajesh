@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&fontColor=CAFF3C&text=%3E_%20Rajesh%20C%20S&fontSize=38&desc=Aspiring+Java+Developer&descColor=8AFF57&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&height=220&fontColor=CAFF3C&text=Rajesh%20C%20S&fontSize=50&fontAlignY=35&desc=Aspiring+Java+Developer&descAlignY=58&descSize=20&descColor=8AFF57&animation=fadeIn" />
 </div>
 
 <div align="center">
@@ -151,7 +151,7 @@ open_to:
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=craftedbyrajesh&show_icons=true&hide_border=true&title_color=CAFF3C&icon_color=8AFF57&text_color=E8F5E1&bg_color=0A0F08" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=craftedbyrajesh&hide_border=true&background=0A0F08&stroke=CAFF3C&ring=8AFF57&fire=CAFF3C&currStreakLabel=CAFF3C" />
+<img height="165" src="https://streak-stats.demolab.com/?user=craftedbyrajesh&hide_border=true&background=0A0F08&stroke=CAFF3C&ring=8AFF57&fire=CAFF3C&currStreakLabel=CAFF3C" />
 
 </div>
 
