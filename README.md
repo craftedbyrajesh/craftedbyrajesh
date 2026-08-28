@@ -56,7 +56,7 @@ OPEN_TO  =  Entry-Level Java Developer Roles
 | :-- | :-- |
 | Backend | Spring Boot, Spring Security, Spring Data JPA, JDBC, Hibernate, REST APIs |
 | Microservices | Eureka Service Discovery, Feign Clients, API Gateway |
-| Database | MySQL, PostgreSQL — schema design, foreign key constraints |
+| Database | MySQL, PostgreSQL - schema design, foreign key constraints |
 | Frontend | React (functional components, hooks) |
 | DevOps | Docker, Kubernetes, GitHub Actions CI/CD |
 | Concepts | SDLC, Agile, Scrum, Cloud Computing fundamentals |
@@ -77,7 +77,7 @@ Multi-vendor e-commerce backend with full product, cart, and order flow.
 </details>
 
 <details>
-<summary><b>&#9654; Quiz Application â Microservices</b></summary>
+<summary><b>&#9654; Quiz Application - Microservices</b></summary>
 
 Microservices-based quiz app split into independent services.
 
@@ -92,7 +92,7 @@ Microservices-based quiz app split into independent services.
 <details>
 <summary><b>&#9654; AI-Powered Video Generation System</b></summary>
 
-End-to-end pipeline: topic â classification â script â assembled video.
+End-to-end pipeline: topic -> classification -> script -> assembled video.
 
 | Aspect | Detail |
 | :-- | :-- |
@@ -104,12 +104,12 @@ End-to-end pipeline: topic â classification â script â assembled 
 
 ## `> cat experience.log`
 
-**Full Stack Web Development Intern** â TechnoTut Solutions LLP
-`11/2024 - 01/2025`
+**Full Stack Web Development Intern** - TechnoTut Solutions LLP
+`11/2024 – 01/2025`
 - Performed backend database operations using MySQL and JDBC
 - Assisted in integrating frontend and backend components using Java, HTML, CSS, JavaScript
 
-`Skills: Java Â· MySQL Â· JDBC Â· HTML Â· CSS Â· JavaScript`
+`Skills: Java | MySQL | JDBC | HTML | CSS | JavaScript`
 
 ## `> cat education.yaml`
 
@@ -118,16 +118,16 @@ education:
   - degree: Master of Computer Applications
     school: ATME College of Engineering, Mysuru
     gpa: 8.31 / 10.0
-    duration: 02/2024 - 12/2025
+    duration: 02/2024 – 12/2025
 
   - degree: Bachelor of Computer Applications
     school: Seshadripuram Degree College, Mysuru
     gpa: 8.36 / 10.0
-    duration: 10/2020 - 09/2023
+    duration: 10/2020 – 09/2023
 
 certifications:
-  - Web Development Fundamentals â LetsPro Academy
-  - Java, Spring Boot & Microservices â Telusko (Udemy)
+  - Web Development Fundamentals - LetsPro Academy
+  - Java, Spring Boot & Microservices - Telusko (Udemy)
 ```
 
 ## `> cat current-focus.yaml`
@@ -148,7 +148,6 @@ open_to:
 ## `> github-stats`
 
 <div align="center">
-
 
 <img height="165" src="https://streak-stats.demolab.com/?user=craftedbyrajesh&hide_border=true&background=0A0F08&stroke=CAFF3C&ring=8AFF57&fire=CAFF3C&currStreakLabel=CAFF3C" />
 
