@@ -1,9 +1,9 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&height=220&fontColor=CAFF3C&text=Rajesh%20C%20S&fontSize=50&fontAlignY=35&desc=Aspiring+Java+Developer&descAlignY=58&descSize=20&descColor=8AFF57&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&height=220&fontColor=CAFF3C&text=Rajesh%20C%20S&fontSize=50&fontAlignY=35&desc=Entry-Level+Java+Developer&descAlignY=58&descSize=20&descColor=8AFF57&animation=fadeIn" />
 </div>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=CAFF3C&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Aspiring+Java+Developer;%24+skills+%E2%86%92+Java+%7C+Spring+Boot+%7C+MySQL+%7C+React;%24+building+%E2%86%92+Microservices+%26+REST+APIs;%24+cat+open-to.txt+%E2%86%92+Entry-Level+Java+Developer+Roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=CAFF3C&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Entry-Level+Java+Developer;%24+skills+%E2%86%92+Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Eureka;%24+building+%E2%86%92+Microservices+%26+Distributed+Systems;%24+cat+open-to.txt+%E2%86%92+Entry-Level+Java+Developer+Roles" />
 </div>
 
 <div align="center">
@@ -25,14 +25,14 @@
 
 ## `> whoami`
 
-Aspiring Java Developer with hands-on experience building a multi-vendor e-commerce platform, a microservices-based quiz application, and an AI video generation pipeline. Comfortable with REST API design, JWT-based security, and service-to-service communication with Eureka and Feign. Looking to keep building on this foundation in an entry-level Java Developer role.
+Entry-level Java Developer with hands-on project experience building REST APIs and microservices using Java, Spring Boot, Spring Data JPA, and PostgreSQL. Experienced in migrating monolithic applications into independently deployable services using Eureka, OpenFeign, and Spring Cloud API Gateway, with additional experience in Docker containerization, JWT-based security, and REST API testing with Postman. Seeking an entry-level Java Developer role to contribute to backend and distributed application development.
 
 ```bash
 $ cat .profile
 
-ROLE     =  Aspiring Java Developer
-DOMAIN   =  Backend Development | Microservices | Full Stack
-STACK    =  Java | Spring Boot | MySQL | React | Docker
+ROLE     =  Entry-Level Java Developer
+DOMAIN   =  Backend Development | Microservices | Distributed Systems
+STACK    =  Java | Spring Boot | PostgreSQL | Eureka | OpenFeign | Docker
 OPEN_TO  =  Entry-Level Java Developer Roles
 ```
 
@@ -54,25 +54,38 @@ OPEN_TO  =  Entry-Level Java Developer Roles
 
 | Domain | Details |
 | :-- | :-- |
-| Backend | Spring Boot, Spring Security, Spring Data JPA, JDBC, Hibernate, REST APIs |
-| Microservices | Eureka Service Discovery, Feign Clients, API Gateway |
-| Database | MySQL, PostgreSQL - schema design, foreign key constraints |
-| Frontend | React (functional components, hooks) |
-| DevOps | Docker, Kubernetes, GitHub Actions CI/CD |
+| Backend | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs |
+| Microservices | Eureka Service Discovery, OpenFeign, Spring Cloud API Gateway, Load Balancing |
+| Database | PostgreSQL, MySQL - schema design, foreign key constraints |
+| Frontend | React, Next.js, HTML5, CSS3 |
+| DevOps | Docker, Docker Compose, Git, GitHub, GitHub Actions CI/CD |
 | Concepts | SDLC, Agile, Scrum, Cloud Computing fundamentals |
 
 ## `> ls /projects`
 
 <details open>
-<summary><b>&#9654; MultiMart E-Commerce Platform</b></summary>
+<summary><b>&#9654; MultiMart E-Commerce Platform (Monolithic)</b></summary>
 
 Multi-vendor e-commerce backend with full product, cart, and order flow.
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Java, Spring Boot, Spring Security, MySQL, React |
-| **Features** | JWT auth with role-based access, REST APIs for product/cart/order handling, MySQL schema with foreign key constraints, full React checkout flow |
-| **Repo** | [View](https://github.com/craftedbyrajesh/multimart-ecommerce) |
+| **Stack** | Java, Spring Boot, Spring Data JPA, PostgreSQL, Docker |
+| **Features** | Layered architecture, REST APIs for user/product/cart/order handling, PostgreSQL with Docker Compose, Spring Boot Actuator monitoring |
+| **Repo** | [View](https://github.com/craftedbyrajesh/multimart-ecommerce-monolith) |
+
+</details>
+
+<details>
+<summary><b>&#9654; MultiMart E-Commerce Platform (Microservices)</b></summary>
+
+The same e-commerce domain decomposed into independent User, Product, and Order services.
+
+| Aspect | Detail |
+| :-- | :-- |
+| **Stack** | Java, Spring Boot, PostgreSQL, RestTemplate, Docker |
+| **Features** | Database-per-service, ID-based references instead of shared entities, inter-service HTTP communication |
+| **Repo** | [View](https://github.com/craftedbyrajesh/multimart-ecommerce-microservices) |
 
 </details>
 
@@ -83,22 +96,22 @@ Microservices-based quiz app split into independent services.
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Java, Spring Boot, Eureka, Feign, API Gateway |
-| **Features** | Question Service + Quiz Service communicating via Feign, Eureka server for service discovery, Spring Cloud API Gateway as single entry point |
-| **Repo** | [View](https://github.com/craftedbyrajesh/quiz-microservices) |
+| **Stack** | Java, Spring Boot, Eureka, OpenFeign, API Gateway |
+| **Features** | Question Service + Quiz Service communicating via OpenFeign, Eureka server for service discovery, Spring Cloud API Gateway as single entry point |
+| **Repo** | [View](https://github.com/craftedbyrajesh/quiz--microservices-application) |
 
 </details>
 
 <details>
 <summary><b>&#9654; AI-Powered Video Generation System</b></summary>
 
-End-to-end pipeline: topic -> classification -> script -> assembled video.
+Full-stack AI SaaS app: topic -> script -> voice -> captions -> images -> rendered video.
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Python, Flask, Scikit-learn, Next.js, Docker |
-| **Features** | Scikit-learn classification + Flask APIs, Dockerized services (image gen, TTS, STT), Inngest task orchestration |
-| **Repo** | [View](https://github.com/craftedbyrajesh/ai-video-generation) |
+| **Stack** | Next.js, React, Firebase Auth, Convex, Inngest, Remotion |
+| **Features** | Google authentication, background job pipeline with automatic retries, AI script/voice/image generation, programmatic video rendering |
+| **Repo** | [View](https://github.com/craftedbyrajesh/ai-video-generator) |
 
 </details>
 
