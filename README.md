@@ -1,9 +1,9 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&height=220&fontColor=CAFF3C&text=Rajesh%20C%20S&fontSize=50&fontAlignY=35&desc=Entry-Level+Java+Developer&descAlignY=58&descSize=20&descColor=8AFF57&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&height=220&fontColor=CAFF3C&text=Rajesh%20C%20S&fontSize=50&fontAlignY=35&desc=Entry-Level+Java+Developer&descAlignY=58&descSize=20&descColor=8AFF57&animation=fadeIn" alt="Rajesh C S — Entry-Level Java Developer" />
 </div>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=CAFF3C&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Entry-Level+Java+Developer;%24+skills+%E2%86%92+Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Eureka;%24+building+%E2%86%92+Microservices+%26+Distributed+Systems;%24+cat+open-to.txt+%E2%86%92+Entry-Level+Java+Developer+Roles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=CAFF3C&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+Entry-Level+Java+Developer;%24+skills+%E2%86%92+Java+%7C+Spring+Boot+%7C+PostgreSQL+%7C+Docker;%24+building+%E2%86%92+Microservices+%26+AI-Powered+Backends;%24+cat+open-to.txt+%E2%86%92+Entry-Level+Java+Developer+Roles" alt="Backend development, microservices, and Spring AI" />
 </div>
 
 <div align="center">
@@ -25,102 +25,105 @@
 
 ## `> whoami`
 
-Entry-level Java Developer with hands-on project experience building REST APIs and microservices using Java, Spring Boot, Spring Data JPA, and PostgreSQL. Experienced in migrating monolithic applications into independently deployable services using Eureka, OpenFeign, and Spring Cloud API Gateway, with additional experience in Docker containerization, JWT-based security, and REST API testing with Postman. Seeking an entry-level Java Developer role to contribute to backend and distributed application development.
+Entry-level Java Developer and MCA graduate with hands-on project experience in backend development, REST APIs, microservices, and AI-powered applications. My primary stack includes Java, Spring Boot, Spring Data JPA, PostgreSQL, and Docker.
+
+My recent projects bring together event-driven microservices, REST API security, database migrations, integration testing, observability, and container-based CI/CD. I am also building experience with Spring AI, vector databases, and retrieval-augmented generation (RAG) for document intelligence.
+
+I am seeking an entry-level Java Developer or Backend Developer role where I can contribute to maintainable backend services and continue developing my software engineering skills.
 
 ```bash
 $ cat .profile
 
 ROLE     =  Entry-Level Java Developer
-DOMAIN   =  Backend Development | Microservices | Distributed Systems
-STACK    =  Java | Spring Boot | PostgreSQL | Eureka | OpenFeign | Docker
-OPEN_TO  =  Entry-Level Java Developer Roles
+DOMAIN   =  Backend Development | Microservices | AI Integration
+STACK    =  Java | Spring Boot | PostgreSQL | Docker | Spring AI
+OPEN_TO  =  Java Developer | Backend Developer
 ```
 
 ## `> ls /tech-stack`
 
 **Languages & Backend**
-![Skills](https://skillicons.dev/icons?i=java,spring,hibernate,nodejs&theme=dark)
 
-**Database & DevOps**
-![Skills](https://skillicons.dev/icons?i=mysql,postgres,docker,kubernetes,git,github&theme=dark)
+![Languages and backend](https://skillicons.dev/icons?i=java,spring,hibernate,nodejs&theme=dark)
+
+**Databases & Messaging**
+
+![Databases and messaging](https://skillicons.dev/icons?i=postgres,mysql,rabbitmq&theme=dark)
+
+**DevOps, Build Tools & Observability**
+
+![DevOps and build tools](https://skillicons.dev/icons?i=docker,git,github,githubactions,maven,prometheus,grafana&theme=dark)
 
 **Frontend**
-![Skills](https://skillicons.dev/icons?i=html,css,js,react&theme=dark)
 
-**Tools**
-![Skills](https://skillicons.dev/icons?i=eclipse,vscode,postman,githubactions&theme=dark)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,bootstrap&theme=dark)
+
+**Development Tools**
+
+![Development tools](https://skillicons.dev/icons?i=idea,eclipse,vscode,postman&theme=dark)
 
 ## `> cat expertise.md`
 
-| Domain | Details |
+Technologies and engineering concepts practiced across my portfolio projects, including Mindvault and BookHaven.
+
+| Domain | Skills and project experience |
 | :-- | :-- |
-| Backend | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, JDBC, REST APIs |
-| Microservices | Eureka Service Discovery, OpenFeign, Spring Cloud API Gateway, Load Balancing |
-| Database | PostgreSQL, MySQL - schema design, foreign key constraints |
-| Frontend | React, Next.js, HTML5, CSS3 |
-| DevOps | Docker, Docker Compose, Git, GitHub, GitHub Actions CI/CD |
-| Concepts | SDLC, Agile, Scrum, Cloud Computing fundamentals |
+| Java & Spring Backend | Java 21, OOP, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, JDBC, REST APIs, layered architecture |
+| Microservices & REST Clients | Spring Cloud Gateway, API routing, Eureka, OpenFeign, Spring RestClient, inter-service HTTP communication |
+| Authentication & Security | Spring Security, JWT, OAuth2, OpenID Connect (OIDC), Keycloak, stateless authentication, BCrypt, role-based access configuration |
+| AI & RAG | Spring AI, OpenAI API, ChatClient, ChatMemory, retrieval-augmented generation (RAG), document-grounded Q&A |
+| Document Processing & Vector Search | PDF reader, Apache Tika, token-based chunking, embeddings, PostgreSQL pgvector, HNSW indexing, cosine similarity search |
+| API Design | OpenAPI, Swagger UI, request validation, centralized exception handling, Server-Sent Events (SSE) |
+| Messaging & Resilience | RabbitMQ, event-driven architecture, asynchronous messaging, event deduplication, scheduled order processing, Resilience4j retry and circuit breaker |
+| Databases & Persistence | PostgreSQL, MySQL, SQL, relational schema design, Flyway database migrations, JPA-backed conversation memory |
+| Testing | JUnit, Testcontainers (PostgreSQL, RabbitMQ, Keycloak), WireMock, integration testing, Postman |
+| Observability | Spring Boot Actuator, Prometheus, Grafana, Loki, Tempo, metrics, centralized logging and distributed tracing setup |
+| DevOps & Build | Docker, Docker Compose, Docker Hub, Maven Wrapper, Spring Boot build images, Git, GitHub, GitHub Actions CI/CD, environment-based configuration |
+| Frontend & API Integration | React, TypeScript, Vite, Tailwind CSS, Zustand, Axios, Spring MVC with Thymeleaf, Alpine.js, Bootstrap; prior experience with Next.js, HTML, CSS and JavaScript |
+| Fundamentals | SDLC, Agile, Scrum, cloud computing fundamentals |
 
 ## `> ls /projects`
 
 <details open>
-<summary><b>&#9654; MultiMart E-Commerce Platform (Monolithic)</b></summary>
+<summary><b>01 &#9654; Mindvault — AI-Powered Knowledge Intelligence Platform</b></summary>
 
-Multi-vendor e-commerce backend with full product, cart, and order flow.
+A full-stack, Spring AI-based portfolio adaptation for document ingestion, semantic retrieval, and conversational question answering using retrieval-augmented generation (RAG).
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Java, Spring Boot, Spring Data JPA, PostgreSQL, Docker |
-| **Features** | Layered architecture, REST APIs for user/product/cart/order handling, PostgreSQL with Docker Compose, Spring Boot Actuator monitoring |
-| **Repo** | [View](https://github.com/craftedbyrajesh/multimart-ecommerce-monolith) |
+| **Stack** | Java 21, Spring Boot, Spring AI, OpenAI API, PostgreSQL, pgvector, Spring Security, JWT, Apache Tika, React, TypeScript, Vite, Tailwind CSS, Zustand, Docker Compose |
+| **Architecture** | Layered Spring Boot REST API, PDF/Tika document parsing, token-based text chunking, vector embeddings, HNSW indexing and JPA-backed chat memory |
+| **Features** | Multi-format document upload, embedding generation, cosine similarity search, citation-aware Q&A, streaming responses using SSE, JWT login and OpenAPI documentation |
+| **My work** | Tutorial-based project adaptation, Maven and Java package refactoring, environment-variable configuration, frontend branding, local runtime troubleshooting, GitHub documentation |
+| **Status** | Database, backend, frontend, and authenticated dashboard verified locally; end-to-end indexing and AI chat validation pending available API credits |
+| **Repository** | [View Mindvault](https://github.com/craftedbyrajesh/mindvault-platform) — access may be restricted while licensing and testing are reviewed |
 
 </details>
 
-<details>
-<summary><b>&#9654; MultiMart E-Commerce Platform (Microservices)</b></summary>
+<details open>
+<summary><b>02 &#9654; BookHaven Commerce Platform</b></summary>
 
-The same e-commerce domain decomposed into independent User, Product, and Order services.
-
-| Aspect | Detail |
-| :-- | :-- |
-| **Stack** | Java, Spring Boot, PostgreSQL, RestTemplate, Docker |
-| **Features** | Database-per-service, ID-based references instead of shared entities, inter-service HTTP communication |
-| **Repo** | [View](https://github.com/craftedbyrajesh/multimart-ecommerce-microservices) |
-
-</details>
-
-<details>
-<summary><b>&#9654; Quiz Application - Microservices</b></summary>
-
-Microservices-based quiz app split into independent services.
+A Java/Spring Boot commerce platform adapted from a tutorial-based bookstore architecture, with catalog, order, and notification services, a gateway, and an OAuth2-secured storefront.
 
 | Aspect | Detail |
 | :-- | :-- |
-| **Stack** | Java, Spring Boot, Eureka, OpenFeign, API Gateway |
-| **Features** | Question Service + Quiz Service communicating via OpenFeign, Eureka server for service discovery, Spring Cloud API Gateway as single entry point |
-| **Repo** | [View](https://github.com/craftedbyrajesh/quiz--microservices-application) |
-
-</details>
-
-<details>
-<summary><b>&#9654; AI-Powered Video Generation System</b></summary>
-
-Full-stack AI SaaS app: topic -> script -> voice -> captions -> images -> rendered video.
-
-| Aspect | Detail |
-| :-- | :-- |
-| **Stack** | Next.js, React, Firebase Auth, Convex, Inngest, Remotion |
-| **Features** | Google authentication, background job pipeline with automatic retries, AI script/voice/image generation, programmatic video rendering |
-| **Repo** | [View](https://github.com/craftedbyrajesh/ai-video-generator) |
+| **Stack** | Java 21, Spring Boot, Spring Cloud Gateway, PostgreSQL, RabbitMQ, Keycloak, Flyway, Resilience4j, Thymeleaf, Alpine.js, Bootstrap, Docker |
+| **Architecture** | Catalog Service, Order Service, Notification Service, API Gateway, Storefront Webapp |
+| **Features** | REST APIs, Spring RestClient, scheduled order processing, RabbitMQ events, notification-event deduplication, JWT resource-server security, OAuth2/OIDC login, retry and circuit breaker |
+| **Testing** | JUnit integration tests, Testcontainers for PostgreSQL, RabbitMQ and Keycloak; WireMock for service dependencies |
+| **DevOps** | Docker Compose, Spring Boot Maven image builds, GitHub Actions CI/CD, Docker Hub image publishing workflows, Prometheus, Grafana, Loki and Tempo observability configuration |
+| **My work** | Repository/package restructuring, application branding, build configuration and CI/CD setup, local order-flow verification |
+| **Repository** | [View BookHaven](https://github.com/craftedbyrajesh/bookhaven-commerce-platform) |
 
 </details>
 
 ## `> cat experience.log`
 
-**Full Stack Web Development Intern** - TechnoTut Solutions LLP
+**Full Stack Web Development Intern** — TechnoTut Solutions LLP  
 `11/2024 – 01/2025`
-- Performed backend database operations using MySQL and JDBC
-- Assisted in integrating frontend and backend components using Java, HTML, CSS, JavaScript
+
+- Performed backend database operations using Java, JDBC, and MySQL.
+- Assisted in integrating frontend and backend components using Java, HTML, CSS, and JavaScript.
 
 `Skills: Java | MySQL | JDBC | HTML | CSS | JavaScript`
 
@@ -147,27 +150,31 @@ certifications:
 
 ```yaml
 learning:
+  - Spring AI and RAG integration
+  - Backend security and user-data isolation
+  - Integration testing and CI/CD
   - Kubernetes and container orchestration
-  - CI/CD pipeline design with GitHub Actions
 
 building:
-  - Portfolio projects to strengthen backend + microservices skills
+  - Mindvault - AI-powered knowledge intelligence
+  - BookHaven - microservices commerce platform
 
 open_to:
   - Entry-level Java Developer roles
-  - Backend / Full Stack opportunities
+  - Backend Developer roles
+  - Full Stack Java Developer opportunities
 ```
 
 ## `> github-stats`
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com/?user=craftedbyrajesh&hide_border=true&background=0A0F08&stroke=CAFF3C&ring=8AFF57&fire=CAFF3C&currStreakLabel=CAFF3C" />
+<img height="165" src="https://streak-stats.demolab.com/?user=craftedbyrajesh&hide_border=true&background=0A0F08&stroke=CAFF3C&ring=8AFF57&fire=CAFF3C&currStreakLabel=CAFF3C" alt="GitHub contribution streak statistics" />
 
 </div>
 
 ---
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&fontColor=CAFF3C&text=Thanks%20for%20visiting!&fontSize=22&section=footer&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0A0F08&fontColor=CAFF3C&text=Thanks%20for%20visiting!&fontSize=22&section=footer&animation=fadeIn" alt="Thanks for visiting!" />
 </div>
